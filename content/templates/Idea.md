@@ -1,7 +1,8 @@
 ---
-title: "<% tp.file.title %>"
-date: <% tp.date.now("YYYY-MM-DD") %>
-tags: [idea]
+title: "{{title}}"
+date: "{{date:YYYY-MM-DD}}"
+tags:
+  - idea
 draft: true
 ---
 

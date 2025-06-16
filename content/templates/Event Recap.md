@@ -1,10 +1,11 @@
 ---
-title: "<% tp.date.now('YYYY-MM-DD') %> — <% tp.file.title %>"
-date: <% tp.date.now("YYYY-MM-DD") %>
-tags: [event, ]
+title: "{{date:YYYY-MM-DD}} — {{title}}"
+date: "{{date:YYYY-MM-DD}}"
+tags:
+  - event
 location: 
 draft: false
-summary: >
+summary: |
   Key takeaway in 20 words.
 ---
 

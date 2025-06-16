@@ -1,11 +1,12 @@
 ---
-title: "<% tp.file.title %>"
-date: <% tp.date.now("YYYY-MM-DD") %>
-tags: [project, ]
-summary: >
+title: "{{title}}"
+date: "{{date:YYYY-MM-DD}}"
+tags:
+  - project
+summary: |
   Elevator-pitch description (appears on the card).
-status: idea               # idea | in-progress | completed
-cover: ./img/<image>.png   # or full URL
+status: idea
+cover: ./img/<image>.png
 draft: false
 ---
 

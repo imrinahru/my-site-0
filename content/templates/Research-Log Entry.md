@@ -1,7 +1,8 @@
 ---
-title: "<% tp.date.now('YYYY-MM-DD') %> — <% tp.file.title %>"
-date: <% tp.date.now("YYYY-MM-DD") %>
-tags: [log, ]
+title: "{{date:YYYY-MM-DD}} — {{title}}"
+date: "{{date:YYYY-MM-DD}}"
+tags:
+  - log
 draft: false
 ---
 

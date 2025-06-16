@@ -1,9 +1,10 @@
 ---
-title: "<Author> (<Year>) — <Work>"
-date: <% tp.date.now("YYYY-MM-DD") %>
-tags: [reading, ]
+title: <Author> (<Year>) — <Work>
+date: "{{date:YYYY-MM-DD}}"
+tags:
+  - reading
 draft: false
-summary: >
+summary: |
   1-line statement of the author’s main argument.
 link: https://doi.org/...
 ---

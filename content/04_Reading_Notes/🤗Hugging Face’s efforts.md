@@ -1,6 +1,6 @@
 ---
-title: <Author> (<Year>) — <Work>
-date: <% tp.date.now("YYYY-MM-DD") %>
+title: "<Hugging Face> (<2024>) — <Hugging Face’s efforts: Ethics and Society 🤗🌎>"
+date: "{{date:YYYY-MM-DD}}"
 tags:
   - reading
 draft: false

@@ -1,11 +1,12 @@
 ---
-title: "<% tp.file.title %>"
-date: <% tp.date.now("YYYY-MM-DD") %>
-tags: [essay, ]
-summary: >
+title: "{{title}}"
+date: "{{date:YYYY-MM-DD}}"
+tags:
+  - essay
+summary: |
   One-sentence teaser that will show on the card and in RSS feeds.
-draft: true                # flip to false when ready to publish
-cover:                     # optional local path or web URL
+draft: true
+cover:
 ---
 
 ## TL;DR  
