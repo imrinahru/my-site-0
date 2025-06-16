@@ -1,5 +1,5 @@
 ---
-title: "<Hugging Face> (<2024>) — <Hugging Face’s efforts: Ethics and Society 🤗🌎>"
+title: "Hugging Face (2024) — Hugging Face’s efforts: Ethics and Society 🤗🌎"
 date: "{{date:YYYY-MM-DD}}"
 tags:
   - reading
