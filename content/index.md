@@ -1,1 +1,0 @@
-C:/Users/rinac/Documents/Obsidian Vault/00_Home/index.md

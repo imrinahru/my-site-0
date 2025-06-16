@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>AI Commons Garden</title>
+      <link>https://imrinahru.github.io/my-site</link>
+      <description>Last 10 notes on AI Commons Garden</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Hugging Face (2024) — Hugging Face’s efforts: Ethics and Society 🤗🌎</title>
+    <link>https://imrinahru.github.io/my-site/04_Reading_Notes/%F0%9F%A4%97Hugging-Face%E2%80%99s-efforts</link>
+    <guid>https://imrinahru.github.io/my-site/04_Reading_Notes/%F0%9F%A4%97Hugging-Face%E2%80%99s-efforts</guid>
+    <description> Direct quote that captures the essence.</description>
+    <pubDate>Mon, 16 Jun 2025 09:11:43 GMT</pubDate>
+  </item><item>
+    <title>Home</title>
+    <link>https://imrinahru.github.io/my-site/</link>
+    <guid>https://imrinahru.github.io/my-site/</guid>
+    <description> Welcome! This site collects essays, projects, event notes and reading highlights about treating AI as a shared global resource—an AI Commons.</description>
+    <pubDate>Mon, 16 Jun 2025 08:44:32 GMT</pubDate>
+  </item><item>
+    <title>Essays</title>
+    <link>https://imrinahru.github.io/my-site/01_Essays/</link>
+    <guid>https://imrinahru.github.io/my-site/01_Essays/</guid>
+    <description>Below you’ll find every polished essay, newest first. Each card shows the date, tags and a one-sentence summary.</description>
+    <pubDate>Mon, 16 Jun 2025 05:24:04 GMT</pubDate>
+  </item><item>
+    <title>Projects</title>
+    <link>https://imrinahru.github.io/my-site/02_Projects/</link>
+    <guid>https://imrinahru.github.io/my-site/02_Projects/</guid>
+    <description>Click a card to dive into a project’s goals, progress logs and resources.</description>
+    <pubDate>Mon, 16 Jun 2025 05:24:04 GMT</pubDate>
+  </item><item>
+    <title>Events</title>
+    <link>https://imrinahru.github.io/my-site/03_Events/</link>
+    <guid>https://imrinahru.github.io/my-site/03_Events/</guid>
+    <description>Recaps usually include key take-aways, slides and links to recordings when available.</description>
+    <pubDate>Mon, 16 Jun 2025 05:24:04 GMT</pubDate>
+  </item><item>
+    <title>Reading Notes</title>
+    <link>https://imrinahru.github.io/my-site/04_Reading_Notes/</link>
+    <guid>https://imrinahru.github.io/my-site/04_Reading_Notes/</guid>
+    <description>Use the tag chips on each card to filter by topic (governance, ethics, licensing, …).</description>
+    <pubDate>Mon, 16 Jun 2025 05:24:04 GMT</pubDate>
+  </item><item>
+    <title>Research Log</title>
+    <link>https://imrinahru.github.io/my-site/05_Research_Log/</link>
+    <guid>https://imrinahru.github.io/my-site/05_Research_Log/</guid>
+    <description>Entries are timestamped and may link to code snippets or datasets in assets/.</description>
+    <pubDate>Mon, 16 Jun 2025 05:24:04 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
