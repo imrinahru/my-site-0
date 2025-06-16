@@ -14,4 +14,3 @@ draft: false
 - [[Projects/index|Ongoing Projects]]
 - [[Events/index|Event Recaps]]
 
----

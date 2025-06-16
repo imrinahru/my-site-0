@@ -1,4 +1,1 @@
----
-title: Home
-redirect: /00_Home/
----
+C:/Users/rinac/Documents/Obsidian Vault/00_Home/index.md

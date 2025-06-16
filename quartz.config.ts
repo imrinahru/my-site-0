@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
+    pageTitle: "AI Commons Garden",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
@@ -16,8 +16,15 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "en-US",
-    baseUrl: "quartz.jzhao.xyz",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    baseUrl: "imrinahru.github.io/my-site",
+    ignorePatterns: ["00_Home/*", "99_Drafts/*", "private", "templates", ".obsidian"],
+
+  // sidebarLinks: [
+  //   { text: "Home", link: "/" },
+  //   { text: "Notes", link: "/notes" },
+  //   { text: "About", link: "/about" }
+  // ],
+
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
